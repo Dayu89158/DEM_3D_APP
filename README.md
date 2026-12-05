@@ -22,13 +22,21 @@ Transform digital elevation data into customizable 3D terrain models for 3D prin
 
 DEM 3D Terrain Generator 是一款基于 Python、PyQt5 和 OpenGL 开发的桌面地形建模工具。通过导入 DEM（Digital Elevation Model，数字高程模型）数据，可以生成具有自定义外形、尺寸、地形高度和底座的三维网格模型，用于地形摆件、地理教学、三维可视化及 3D 打印。
 
-<!-- 可选：将真实软件截图和打印成品照片上传到 docs/images/ 后，删除本段注释的起止标记。
 ## 软件展示 · Gallery
 
-| 软件界面 | 3D 打印成品 |
-| :---: | :---: |
-| ![软件界面](docs/images/interface.png) | ![打印成品](docs/images/printed-terrain.jpg) |
--->
+<p align="center">
+  <img src="docs/images/interface.png" width="85%" alt="Software Interface">
+</p>
+
+<p align="center">
+  软件操作界面 · Software Interface
+</p>
+
+| 三维地形模型 | 3D 打印成品 | 彩色地形成品 |
+| :---: | :---: | :---: |
+| <img src="docs/images/terrain-model.png" width="250"> | <img src="docs/images/printed-terrain.jpg" width="250"> | <img src="docs/images/terrain-with-color.jpg" width="250"> |
+| 3D Terrain Model | 3D Printed Model | Colored Terrain Model |
+
 
 ## 软件下载 · Download
 
